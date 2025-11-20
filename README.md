@@ -11,13 +11,13 @@ Each API call sometimes fails on purpose so we can practice handling errors.
 
 ## Features
 1. API Simulator
-I created three async simulation functions:
-- fetchProductCatalog()
-- fetchProductReviews(productId)
-- fetchSalesReport()
+- I created three async simulation functions:
+    - fetchProductCatalog()
+    - fetchProductReviews(productId)
+    - fetchSalesReport()
 Each function sometimes rejects with an error so I can practice handling failures.
 2. Custom Error Classes
-I created:
-- NetworkError
-- DataError
+- I created:
+    - NetworkError
+    - DataError
 These make it easier to understand why something failed.
